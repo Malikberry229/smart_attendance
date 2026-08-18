@@ -1,0 +1,38 @@
+/* css/style.css */
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; margin: 0; padding: 0; }
+
+/* KWARA POLY HEADER */
+.kp-header {
+    background-color: #006b3f; /* Kwara Poly Green */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-bottom: 5px solid #fdb913; /* Kwara Poly Gold */
+}
+
+.kp-logo-area { display: flex; align-items: center; gap: 15px; }
+.kp-logo-area img { height: 50px; background: white; border-radius: 50%; padding: 2px; }
+.kp-title h1 { margin: 0; font-size: 20px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+.kp-title small { font-size: 12px; color: #fdb913; }
+
+/* SIDEBAR */
+.sidebar { width: 250px; background: #2d3436; height: 100vh; position: fixed; top: 0; left: 0; padding-top: 80px; color: white; transition: 0.3s; }
+.sidebar a { display: block; padding: 15px 20px; color: #b2bec3; text-decoration: none; border-left: 4px solid transparent; }
+.sidebar a:hover, .sidebar a.active { background: #006b3f; color: white; border-left: 4px solid #fdb913; }
+.sidebar i { margin-right: 10px; width: 20px; text-align: center; }
+
+/* MAIN CONTENT */
+.main-content { margin-left: 250px; padding: 30px; margin-top: 60px; }
+
+/* CARDS & BUTTONS */
+.card { background: white; border-radius: 8px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-top: 3px solid #006b3f; }
+.btn-kp { background: #006b3f; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+.btn-kp:hover { background: #004d2c; }
+.btn-gold { background: #fdb913; color: #000; }
+
+/* LOGIN PAGE SPECIAL */
+.login-body { background: linear-gradient(135deg, #006b3f 0%, #004d2c 100%); display: flex; justify-content: center; align-items: center; height: 100vh; }
+.login-box { background: white; padding: 40px; border-radius: 10px; width: 100%; max-width: 400px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); text-align: center; border-top: 5px solid #fdb913; }
